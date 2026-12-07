@@ -1,0 +1,32 @@
+<div class="titlebar">Code Teacher - Visual Studio Code</div>
+
+<div class="app">
+  <div class="activity"><span class="on">&#128193;</span><span>&#128269;</span><span>&#9881;</span></div>
+
+  <div class="sidebar">
+    <div class="side-title">EXPLORER</div>
+    <button id="openBtn">Open File...</button>
+    <div class="side-sub">OPEN FILES</div>
+    <div id="fileList"></div>
+  </div>
+
+  <div class="main">
+    <div class="tabs">
+      <div class="tab" id="tab">Untitled</div>
+      <button id="runBtn" title="Explain this code">&#9654; Explain</button>
+    </div>
+
+    <div class="editor">
+      <div class="gutter" id="gutter">1</div>
+      <textarea id="code" spellcheck="false" placeholder="File upload karo ya yahan code paste karo..."></textarea>
+    </div>
+
+    <div class="panel">
+      <div class="panel-tabs"><span>PROBLEMS</span><span>OUTPUT</span><span class="on">TERMINAL</span></div>
+      <pre id="terminal">PS C:\code&gt; _</pre>
+    </div>
+  </div>
+</div>
+
+<div class="status"><span>&#9096; main</span><span id="statusText">Ready</span></div>
+<input type="file" id="picker" multiple hidden />

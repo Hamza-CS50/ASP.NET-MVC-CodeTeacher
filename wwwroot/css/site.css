@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #1e1e1e; color: #ccc; font-family: "Segoe UI", sans-serif; font-size: 13px; overflow: hidden; }
+body { display: flex; flex-direction: column; }
+
+.titlebar { height: 30px; background: #3c3c3c; text-align: center; line-height: 30px; font-size: 12px; }
+.app { flex: 1; display: flex; min-height: 0; }
+
+.activity { width: 48px; background: #333; display: flex; flex-direction: column; align-items: center; padding-top: 10px; gap: 22px; font-size: 20px; opacity: .9; }
+.activity .on { border-left: 2px solid #fff; padding-left: 8px; margin-left: -10px; }
+
+.sidebar { width: 240px; background: #252526; padding: 10px; }
+.side-title { font-size: 11px; letter-spacing: 1px; margin-bottom: 10px; }
+.side-sub { font-size: 11px; margin: 14px 0 6px; font-weight: bold; }
+#openBtn { width: 100%; background: #0e639c; color: #fff; border: 0; padding: 6px; cursor: pointer; }
+#openBtn:hover { background: #1177bb; }
+.file { padding: 4px 8px; cursor: pointer; }
+.file:hover { background: #2a2d2e; }
+.file.active { background: #37373d; color: #fff; }
+
+.main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.tabs { height: 35px; background: #252526; display: flex; align-items: center; justify-content: space-between; }
+.tab { background: #1e1e1e; padding: 0 16px; height: 100%; line-height: 35px; border-top: 1px solid #0e639c; color: #fff; }
+#runBtn { background: none; color: #89d185; border: 0; margin-right: 14px; cursor: pointer; font-size: 13px; }
+#runBtn:hover { color: #b5f0b0; }
+
+.editor { flex: 1; display: flex; min-height: 0; font-family: Consolas, "Courier New", monospace; font-size: 14px; line-height: 20px; }
+.gutter { width: 50px; padding: 10px 10px 10px 0; text-align: right; color: #858585; white-space: pre; overflow: hidden; }
+#code { flex: 1; background: #1e1e1e; color: #d4d4d4; border: 0; outline: 0; resize: none; padding: 10px; font: inherit; white-space: pre; overflow: auto; }
+
+.panel { height: 38%; background: #1e1e1e; border-top: 1px solid #3c3c3c; display: flex; flex-direction: column; }
+.panel-tabs { display: flex; gap: 22px; padding: 6px 14px; font-size: 11px; }
+.panel-tabs .on { color: #fff; border-bottom: 1px solid #fff; }
+#terminal { flex: 1; overflow: auto; padding: 4px 14px; font-family: Consolas, monospace; font-size: 14px; white-space: pre-wrap; color: #cccccc; }
+
+.status { height: 22px; background: #007acc; color: #fff; display: flex; gap: 20px; padding: 0 10px; align-items: center; font-size: 12px; }
